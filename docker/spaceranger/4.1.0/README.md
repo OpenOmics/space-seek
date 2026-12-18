@@ -12,13 +12,13 @@ docker build --platform linux/amd64 --no-cache -t spaceranger:v4.1.0 .
 # and check all depedencies were installed
 docker run --platform linux/amd64 --rm -it spaceranger:v4.1.0 /bin/bash
 
-# Updating Tag  before pushing to DockerHub
+# Updating Tag before pushing to Dockerhub
 docker tag spaceranger:v4.1.0 skchronicles/spaceranger:v4.1.0
 docker tag spaceranger:v4.1.0 skchronicles/spaceranger         # latest
 
-# Push to GitHub Container Registry
-docker push --platform linux/amd64 skchronicles/spaceranger:v4.1.0
-docker push --platform linux/amd64 skchronicles/spaceranger:latest
+# Push to Dockerhub
+docker push skchronicles/spaceranger:v4.1.0
+docker push skchronicles/spaceranger:latest
 ```
 
 ### Other Recommended Steps
